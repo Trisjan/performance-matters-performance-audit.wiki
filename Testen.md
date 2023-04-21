@@ -1,7 +1,7 @@
 # Netwerk test
 Er zijn 114 request gedaan met een load tijd van 1.54 secondes maar een finish tijd van 25.57 secondes.
-* Load is het tijdstempel van de laadgebeurtenis: geactiveerd wanneer een resource en de afhankelijke resources zijn geladen. De reactietijd voor een website betekent in het algemeen de Load tijd, omdat dat waarneembaar is voor de gebruiker en op dit punt kan de gebruiker zien dat de browser is voltooid en de pagina klaar is op het scherm.
-* Finish is het tijdstempel van de laatste resource, dus het verandert telkens wanneer een nieuw verzoek wordt gedaan. De Finish tijd in Chrome Devtools bevat de asynchroon laden (niet -blokkerende) objecten/-elementen op de pagina die kunnen blijven downloaden na de ONLOAD -gebeurtenis voor de pagina is geladen.
+* Load is de tijdstempel van de laadgebeurtenis, geactiveerd wanneer een resource en de afhankelijke resources zijn geladen. De reactietijd voor een website betekent in het algemeen de Load tijd, omdat dat waarneembaar is voor de gebruiker en op dit punt kan de gebruiker zien dat de browser is voltooid en de pagina klaar is op het scherm.
+* Finish is de tijdstempel van de laatste resource, dus het verandert telkens wanneer een nieuw verzoek wordt gedaan. De Finish tijd in Chrome Devtools bevat de asynchroon laden (niet -blokkerende) objecten/-elementen op de pagina die kunnen blijven downloaden na de ONLOAD -gebeurtenis voor de pagina is geladen.
 
 ![image](https://user-images.githubusercontent.com/74552944/233575975-457970aa-0687-4677-a5ea-c562d5e6421b.png)
 
